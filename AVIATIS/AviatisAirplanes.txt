@@ -6,8 +6,8 @@
 	"lopa", -470.0, 160.0,
 
     "cockpit", 
-	"Cockpit crew:", 340.0, -370.5, 
-	"Cabin crew:", 170.0, -337.7,
+	"Cockpit crew:", 340.0, -125.97, 
+	"Cabin crew:", 170.0, -57.409,
 
 	"aircraft items", 
 	"Crew Baggage:", 40.0, 0.700,	 
@@ -61,8 +61,8 @@
 	"lopa", -470.0, 160.0,
 
     "cockpit", 
-	"Cockpit crew:", 340.0, -370.5, 
-	"Cabin crew:", 170.0, -337.7,
+	"Cockpit crew:", 340.0, -125.97, 
+	"Cabin crew:", 170.0, -57.409,
 
 	"aircraft items", 
 	"Crew Baggage:", 40.0, 0.700,	 
