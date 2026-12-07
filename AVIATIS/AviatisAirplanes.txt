@@ -1,11 +1,11 @@
 {
  "RA-09005": ["7x",
 	"cgformula", "((x * 1000.0) / y * 100.0 / 131.79) + 25.0",
-        "aircraft", 35372.0, 654.317, //39.04 %
+    "aircraft", 35372.0, 654.317,
 	"cabinmodel", "SalonA",
 	"lopa", -410.0, 150.0,
 
-        "cockpit", 
+    "cockpit", 
 	"Cockpit crew:", 340.0, -370.5, 
 	"Cabin crew:", 170.0, -337.7,
 
@@ -56,11 +56,11 @@
 
  "RA-09010": ["7x",
 	"cgformula", "((x * 1000.0) / y * 100.0 / 131.79) + 25.0",
-        "aircraft", 35593.0, 435.748, //34.29 %
+    "aircraft", 35593.0, 435.748,
 	"cabinmodel", "SalonA",
 	"lopa", -410.0, 150.0,
 
-        "cockpit", 
+    "cockpit", 
 	"Cockpit crew:", 340.0, -370.5, 
 	"Cabin crew:", 170.0, -337.7,
 
