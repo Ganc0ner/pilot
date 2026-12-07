@@ -3,7 +3,7 @@
 	"cgformula", "((x * 1000.0) / y * 100.0 / 131.79) + 25.0",
     "aircraft", 35372.0, 654.317,
 	"cabinmodel", "SalonA",
-	"lopa", -410.0, 150.0,
+	"lopa", -470.0, 160.0,
 
     "cockpit", 
 	"Cockpit crew:", 340.0, -370.5, 
@@ -58,7 +58,7 @@
 	"cgformula", "((x * 1000.0) / y * 100.0 / 131.79) + 25.0",
     "aircraft", 35593.0, 435.748,
 	"cabinmodel", "SalonA",
-	"lopa", -410.0, 150.0,
+	"lopa", -470.0, 160.0,
 
     "cockpit", 
 	"Cockpit crew:", 340.0, -370.5, 
