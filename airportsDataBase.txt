@@ -1952,15 +1952,15 @@
       "RW03",
       27,
       57,
-      6890,
+      7382,
       -10,
       "Rabil (Aristides Pereira Intl)",
       "BVC",
       90,
-      6890,
-      6890,
-      6890,
-      6890,
+      7382,
+      7382,
+      7382,
+      7382,
       "03/21 - ASPHALT. Rwy 21 Right-Hand Circuit. 0900-1900 and by Notam. Customs. Jet A-1. Fire 7.",
       16.1338888888889,
       22.8841666666667,
@@ -1970,15 +1970,15 @@
       "RW21",
       207,
       91,
-      6890,
+      7382,
       -10,
       "Rabil (Aristides Pereira Intl)",
       "BVC",
       90,
-      6890,
-      6890,
-      6890,
-      6890,
+      7382,
+      7382,
+      7382,
+      7382,
       "03/21 - ASPHALT. Rwy 21 Right-Hand Circuit. 0900-1900 and by Notam. Customs. Jet A-1. Fire 7.",
       16.1338888888889,
       22.8841666666667,
@@ -3423,7 +3423,7 @@
       15387,
       11745,
       11745,
-      "02/20 - ASPHALT. - NONE. - NONE.",
+      "02/20 - HIRL. ALS 02. HIALS 20. Rwy 02 Right-Hand Circuit. Dly 0400-1930. Customs: 0600-1445, O/T OR. Jet A-1. Fire 7 , fire 9 O/R 24hr.",
       26.3513888888889,
       31.7166666666667,
       "PCN 59/F/A/W/T"
@@ -3441,7 +3441,7 @@
       13090,
       11745,
       11745,
-      "02/20 - ASPHALT. - NONE. - NONE.",
+      "02/20 - HIRL. ALS 02. HIALS 20. Rwy 02 Right-Hand Circuit. Dly 0400-1930. Customs: 0600-1445, O/T OR. Jet A-1. Fire 7 , fire 9 O/R 24hr.",
       26.3513888888889,
       31.7166666666667,
       "PCN 59/F/A/W/T"
@@ -4296,7 +4296,7 @@
       "15L/33R - HIRL. 15R/33L - RL. ALS. H24. Customs. F-4, Jet A-1. Oxygen. ABN. Fire 8.",
       32.0855555555556,
       20.2672222222222,
-      "PCN 90"
+      "PCN 90/F/B/W/T"
     ],
     [
       "RW33R",
@@ -4314,7 +4314,7 @@
       "15L/33R - HIRL. 15R/33L - RL. ALS. H24. Customs. F-4, Jet A-1. Oxygen. ABN. Fire 8.",
       32.0855555555556,
       20.2672222222222,
-      "PCN 90"
+      "PCN 90/F/B/W/T"
     ],
     [
       "RW15R",
@@ -4332,7 +4332,7 @@
       "15L/33R - HIRL. 15R/33L - RL. ALS. H24. Customs. F-4, Jet A-1. Oxygen. ABN. Fire 8.",
       32.0855555555556,
       20.2672222222222,
-      "PCN 90"
+      "PCN 90/F/B/W/T"
     ],
     [
       "RW33L",
@@ -4350,7 +4350,7 @@
       "15L/33R - HIRL. 15R/33L - RL. ALS. H24. Customs. F-4, Jet A-1. Oxygen. ABN. Fire 8.",
       32.0855555555556,
       20.2672222222222,
-      "PCN 90"
+      "PCN 90/F/B/W/T"
     ]
   ],
   "HLGT": [
@@ -4484,7 +4484,7 @@
       "06/24 - NONE. 13/31 - HIRL. HIALS 31. Days. Customs. F-3, Jet A-1. ABN. Fire 7.",
       26.9838888888889,
       14.4677777777778,
-      ""
+      "PCN 86/F/B/W/U"
     ],
     [
       "RW31",
@@ -4502,7 +4502,7 @@
       "06/24 - NONE. 13/31 - HIRL. HIALS 31. Days. Customs. F-3, Jet A-1. ABN. Fire 7.",
       26.9838888888889,
       14.4677777777778,
-      ""
+      "PCN 86/F/B/W/U"
     ]
   ],
   "HLGS": [
@@ -4596,7 +4596,7 @@
       "10/28 - HIRL. Rwy 28 Right-Hand Circuit. H24 and PPR. Customs: H24. F-3, Jet A-1. Fire 8.",
       32.8847222222222,
       13.2841666666667,
-      "PCN 100"
+      "PCN 76/F/A/W/U"
     ],
     [
       "RW28",
@@ -4614,7 +4614,7 @@
       "10/28 - HIRL. Rwy 28 Right-Hand Circuit. H24 and PPR. Customs: H24. F-3, Jet A-1. Fire 8.",
       32.8847222222222,
       13.2841666666667,
-      "PCN 100"
+      "PCN 76/F/A/W/U"
     ]
   ],
   "HLLT": [
@@ -5877,7 +5877,7 @@
       11352,
       10368,
       10171,
-      "01/19 - HIRL. SALS RWY 19 PERM u/s. 0600-1400. Customs. Jet A-1. ABN. Fire 6 , outside AD HR, firefighting service O/R.",
+      "01/19 - HIRL. 0600-1400. Customs. Jet A-1. ABN. Fire 6 , outside AD HR, firefighting service O/R.",
       14.4844444444444,
       40.7019444444445,
       "PCN 62/F/A/X/U"
@@ -5895,7 +5895,7 @@
       11155,
       10368,
       10171,
-      "01/19 - HIRL. SALS RWY 19 PERM u/s. 0600-1400. Customs. Jet A-1. ABN. Fire 6 , outside AD HR, firefighting service O/R.",
+      "01/19 - HIRL. 0600-1400. Customs. Jet A-1. ABN. Fire 6 , outside AD HR, firefighting service O/R.",
       14.4844444444444,
       40.7019444444445,
       "PCN 62/F/A/X/U"
@@ -6520,7 +6520,7 @@
       "03/21 - RL. H24. Customs. F-4, Jet A-1. ABN. Fire 9.",
       5.0025,
       6.95,
-      "PCN 79/F/B/X/T, "
+      "PCN 79/F/B/X/T"
     ],
     [
       "RW21",
@@ -6538,7 +6538,7 @@
       "03/21 - RL. H24. Customs. F-4, Jet A-1. ABN. Fire 9.",
       5.0025,
       6.95,
-      "PCN 79/F/B/X/T, "
+      "PCN 79/F/B/X/T"
     ]
   ],
   "FMEE": [
@@ -7344,7 +7344,7 @@
       "05/23 - Rwy 05 Right-Hand Circuit. Mon-Fri 0500-1700, Sat 0500-1530 and Sun 0700-1700. Customs: Mon-Fri 0500-1700, Sat 0500-1530 and Sun 0700-1700 (After HR call out), O/T 48hr O/R to: ops@kmi.co.za. F-3, Jet A-1. Fire 7.",
       25.3847222222222,
       31.1,
-      "PCN 56/F/B/X/T"
+      "PCN 56/F/B/X/T, "
     ],
     [
       "RW23",
@@ -7362,7 +7362,7 @@
       "05/23 - Rwy 05 Right-Hand Circuit. Mon-Fri 0500-1700, Sat 0500-1530 and Sun 0700-1700. Customs: Mon-Fri 0500-1700, Sat 0500-1530 and Sun 0700-1700 (After HR call out), O/T 48hr O/R to: ops@kmi.co.za. F-3, Jet A-1. Fire 7.",
       25.3847222222222,
       31.1,
-      "PCN 56/F/B/X/T"
+      "PCN 56/F/B/X/T, "
     ]
   ],
   "FALA": [
@@ -8015,7 +8015,7 @@
       10561,
       10168,
       9774,
-      "18/36 - HIRL. H24. Customs. Jet A-1. ABN. Fire 9.",
+      "18/36 - HIRL. H24. Ops after SS 24hr PNR by 0123499436. Customs: H24. Jet A-1. ABN. Fire 9.",
       15.5844444444444,
       32.5505555555556,
       "PCN 92/F/C/W/T"
@@ -8033,7 +8033,7 @@
       10561,
       10168,
       9774,
-      "18/36 - HIRL. H24. Customs. Jet A-1. ABN. Fire 9.",
+      "18/36 - HIRL. H24. Ops after SS 24hr PNR by 0123499436. Customs: H24. Jet A-1. ABN. Fire 9.",
       15.5844444444444,
       32.5505555555556,
       "PCN 92/F/C/W/T"
@@ -8319,7 +8319,7 @@
       11387,
       10108,
       9911,
-      "18/36 - TARMAC. - NONE. - NONE. - NONE.",
+      "18/36 - HIRL. HIALS 36. H24. Customs. F-3, Jet A-1. ABN. Fire 9.",
       6.21805555555556,
       39.2180555555556,
       "PCN 61/F/A/W/T"
@@ -8337,7 +8337,7 @@
       11387,
       10108,
       9911,
-      "18/36 - TARMAC. - NONE. - NONE. - NONE.",
+      "18/36 - HIRL. HIALS 36. H24. Customs. F-3, Jet A-1. ABN. Fire 9.",
       6.21805555555556,
       39.2180555555556,
       "PCN 61/F/A/W/T"
@@ -8926,7 +8926,7 @@
       "12/30 - HIRL. H24. Customs. F-3, Jet A-1. Fire 8.",
       4.00111111111111,
       9.71722222222222,
-      "PCN 85/F/B/W/T"
+      "PCN 85/F/B/W/T, "
     ],
     [
       "RW30",
@@ -8944,7 +8944,7 @@
       "12/30 - HIRL. H24. Customs. F-3, Jet A-1. Fire 8.",
       4.00111111111111,
       9.71722222222222,
-      "PCN 85/F/B/W/T"
+      "PCN 85/F/B/W/T, "
     ]
   ],
   "FKKR": [
@@ -8999,10 +8999,10 @@
       11686,
       11358,
       11161,
-      "01/19 - HIRL. Take-off rwy 01 prohibited after 2100. H24. Customs. Jet A-1. Fire 8.",
+      "01/19 - HIRL. Take-off rwy 01 prohibited after 2100. PCR turning pad RWY 01: 1530 F/D/X /T and RWY 19: 2170 F/D/X/T. H24. Customs. Jet A-1. Fire 8.",
       3.7175,
       11.5505555555556,
-      "PCN 68/F/B/W/T"
+      "PCN 68/F/B/W/T, "
     ],
     [
       "RW19",
@@ -9017,10 +9017,10 @@
       11686,
       11358,
       11161,
-      "01/19 - HIRL. Take-off rwy 01 prohibited after 2100. H24. Customs. Jet A-1. Fire 8.",
+      "01/19 - HIRL. Take-off rwy 01 prohibited after 2100. PCR turning pad RWY 01: 1530 F/D/X /T and RWY 19: 2170 F/D/X/T. H24. Customs. Jet A-1. Fire 8.",
       3.7175,
       11.5505555555556,
-      "PCN 68/F/B/W/T"
+      "PCN 68/F/B/W/T, "
     ]
   ],
   "FTTC": [
@@ -9268,7 +9268,7 @@
       "04/22 - HIRL. ALS 22. Rwy 22 Right-Hand Circuit. H24. Customs. Jet A-1. Fire 8.",
       3.75083333333333,
       8.70138888888889,
-      "PCN 64/F/C/W/T"
+      "PCN 64/F/C/W/T, "
     ],
     [
       "RW22",
@@ -9286,7 +9286,7 @@
       "04/22 - HIRL. ALS 22. Rwy 22 Right-Hand Circuit. H24. Customs. Jet A-1. Fire 8.",
       3.75083333333333,
       8.70138888888889,
-      "PCN 64/F/C/W/T"
+      "PCN 64/F/C/W/T, "
     ]
   ],
   "FGMY": [
@@ -9684,7 +9684,7 @@
       "06/24 - HIRL. 16/34 - ALS 34. H24. Customs. F-3, Jet A-1. Fire 8.",
       18.3016666666667,
       15.9672222222222,
-      "PCN 99/R/B/W/T, "
+      "PCN 99/R/B/W/T"
     ],
     [
       "RW34",
@@ -9702,7 +9702,7 @@
       "06/24 - HIRL. 16/34 - ALS 34. H24. Customs. F-3, Jet A-1. Fire 8.",
       18.3016666666667,
       15.9672222222222,
-      "PCN 99/R/B/W/T, "
+      "PCN 99/R/B/W/T"
     ]
   ],
   "DRZA": [
@@ -10098,7 +10098,7 @@
       "06/24 - HIRL. Rwy 24 Right-Hand Circuit. H24. Customs. Jet A-1. Fire 8.",
       6.35111111111111,
       2.38333333333333,
-      "PCN 75/F/A/W/T"
+      "PCN 75/F/A/W/T, "
     ],
     [
       "RW24",
@@ -10116,7 +10116,7 @@
       "06/24 - HIRL. Rwy 24 Right-Hand Circuit. H24. Customs. Jet A-1. Fire 8.",
       6.35111111111111,
       2.38333333333333,
-      "PCN 75/F/A/W/T"
+      "PCN 75/F/A/W/T, "
     ]
   ],
   "FLHN": [
@@ -15173,7 +15173,7 @@
       10630,
       10040,
       9843,
-      "11/29 - HIRL. H24. Customs. Fire 5.",
+      "11/29 - HIRL. H24. Customs. Fire 6.",
       39.5844444444444,
       47.2002777777778,
       "PCN 150/F/B/X/T"
@@ -15191,7 +15191,7 @@
       10630,
       10040,
       9843,
-      "11/29 - HIRL. H24. Customs. Fire 5.",
+      "11/29 - HIRL. H24. Customs. Fire 6.",
       39.5844444444444,
       47.2002777777778,
       "PCN 150/F/B/X/T"
@@ -15211,10 +15211,10 @@
       11680,
       11024,
       10827,
-      "12/30 - HIRL. H24. ATND SKD 0500-1400Z. Customs: H24. Jet A-1. Fire 7 H24.",
+      "12/30 - HIRL. H24. ATND SKD 0500-1400Z. Customs: H24. Jet A-1. Fire 8 H24.",
       40.7341666666667,
       46.3172222222222,
-      "PCN 150/F/A/W/T"
+      "PCN 150/F/A/W/T,"
     ],
     [
       "RW30",
@@ -15229,10 +15229,10 @@
       11483,
       11024,
       10827,
-      "12/30 - HIRL. H24. ATND SKD 0500-1400Z. Customs: H24. Jet A-1. Fire 7 H24.",
+      "12/30 - HIRL. H24. ATND SKD 0500-1400Z. Customs: H24. Jet A-1. Fire 8 H24.",
       40.7341666666667,
       46.3172222222222,
-      "PCN 150/F/A/W/T"
+      "PCN 150/F/A/W/T,"
     ]
   ],
   "UBBL": [
@@ -15361,7 +15361,7 @@
       12500,
       11417,
       11417,
-      "16/34 - HIRL. ALS. H24. ATND SKD 0500-1500Z. Customs: H24. Jet A-1. Fire 7 H24.",
+      "16/34 - HIRL. ALS. H24. ATND SKD 0500-1500Z. Customs: H24. Jet A-1. Fire 6 H24.",
       40.8013888888889,
       47.7180555555556,
       "PCN 150/F/B/W/T,"
@@ -15379,7 +15379,7 @@
       11909,
       11417,
       11417,
-      "16/34 - HIRL. ALS. H24. ATND SKD 0500-1500Z. Customs: H24. Jet A-1. Fire 7 H24.",
+      "16/34 - HIRL. ALS. H24. ATND SKD 0500-1500Z. Customs: H24. Jet A-1. Fire 6 H24.",
       40.8013888888889,
       47.7180555555556,
       "PCN 150/F/B/W/T,"
@@ -19667,7 +19667,7 @@
     [
       "RW01",
       10,
-      1329,
+      1330,
       10171,
       -10,
       "Talakan",
@@ -20595,7 +20595,7 @@
     [
       "RW12",
       118,
-      1577,
+      1588,
       11696,
       -5,
       "Irkutsk",
@@ -20615,7 +20615,7 @@
     [
       "RW30",
       298,
-      1688,
+      1675,
       11696,
       -5,
       "Irkutsk",
@@ -21277,7 +21277,7 @@
     [
       "RW02",
       22,
-      830,
+      831,
       10663,
       3,
       "Abakan",
@@ -21297,7 +21297,7 @@
     [
       "RW20",
       202,
-      823,
+      825,
       10663,
       3,
       "Abakan",
@@ -21319,7 +21319,7 @@
     [
       "RW06",
       60,
-      819,
+      825,
       9360,
       7,
       "Barnaul (Mikhaylovka)",
@@ -21357,7 +21357,7 @@
     [
       "RW02",
       20,
-      953,
+      952,
       7057,
       6,
       "Gorno-Altaisk",
@@ -21861,7 +21861,7 @@
     [
       "RW24",
       243,
-      41,
+      45,
       8871,
       2,
       "Khatanga",
@@ -22395,7 +22395,7 @@
     [
       "RW02",
       22,
-      50,
+      51,
       8202,
       7,
       "Sochi",
@@ -22451,7 +22451,7 @@
     [
       "RW24",
       238,
-      86,
+      87,
       9498,
       7,
       "Sochi",
@@ -26225,7 +26225,7 @@
       3970,
       3773,
       3773,
-      "06/24 - CONC/ASPH. - NONE. - NONE.",
+      "06/24 - GRASS. MPa. Rwy 06 Runway closed. Rwy 24 Runway closed. Mon-Fri 0700-1500 (0600-1400). O/T and holidays O/R 24hr PNR within operating hours. ATND SKD Mon-Fri 0700-1500 (0600-1400). O/T and holidays O/R 24hr PNR within operating hours. Customs: Flights from/to Non-Schengen states PPR in written form preceding workday before 1100 (1000) via Fax or E-mail. Jet A-1. Fire 3 Cat 4 O/R 24hr PNR.",
       49.2333333333333,
       18.6022222222222,
       "PCN 45/F/B/X/T"
@@ -26243,7 +26243,7 @@
       3970,
       3773,
       3773,
-      "06/24 - CONC/ASPH. - NONE. - NONE.",
+      "06/24 - GRASS. MPa. Rwy 06 Runway closed. Rwy 24 Runway closed. Mon-Fri 0700-1500 (0600-1400). O/T and holidays O/R 24hr PNR within operating hours. ATND SKD Mon-Fri 0700-1500 (0600-1400). O/T and holidays O/R 24hr PNR within operating hours. Customs: Flights from/to Non-Schengen states PPR in written form preceding workday before 1100 (1000) via Fax or E-mail. Jet A-1. Fire 3 Cat 4 O/R 24hr PNR.",
       49.2333333333333,
       18.6022222222222,
       "PCN 45/F/B/X/T"
@@ -28645,7 +28645,7 @@
       11070,
       9012,
       8855,
-      "11/29 - ASPH/CONC. - NONE. - NONE. - NONE.",
+      "11/29 - Rwy 11 Right-Hand Circuit. Helicopters and light acft: Right-hand circuit rwy 29. H24. Customs. F-3, Jet A-1. Fire 7.",
       34.7169444444444,
       32.4836111111111,
       "PCN 140/F/C/W/T"
@@ -28663,7 +28663,7 @@
       9813,
       8855,
       8855,
-      "11/29 - ASPH/CONC. - NONE. - NONE. - NONE.",
+      "11/29 - Rwy 11 Right-Hand Circuit. Helicopters and light acft: Right-hand circuit rwy 29. H24. Customs. F-3, Jet A-1. Fire 7.",
       34.7169444444444,
       32.4836111111111,
       "PCN 140/F/C/W/T"
@@ -29701,7 +29701,7 @@
       9239,
       9239,
       9239,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
       "PCN 90/F/C/W/T"
@@ -29719,7 +29719,7 @@
       9239,
       9239,
       8744,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
       "PCN 90/F/C/W/T"
@@ -29737,7 +29737,7 @@
       12510,
       12510,
       12510,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
       "PCN 99/F/B/W/T"
@@ -29755,7 +29755,7 @@
       12510,
       12510,
       12510,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
       "PCN 99/F/B/W/T"
@@ -29773,7 +29773,7 @@
       12041,
       14436,
       9843,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
       "PCN 73/F/B/W/T"
@@ -29791,7 +29791,7 @@
       13681,
       14436,
       11286,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
       "PCN 73/F/B/W/T"
@@ -29809,10 +29809,10 @@
       13484,
       13484,
       11368,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
-      "PCN 93/F/C/W/T, "
+      "PCN 93/F/C/W/T"
     ],
     [
       "RW29L",
@@ -29827,10 +29827,10 @@
       14534,
       14534,
       12402,
-      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T. HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. Customs. Jet A-1. ABN. Fire 10.",
+      "09/27 - HIRL. Rwy 09 Right-Hand Circuit. Rwy 09 first 1706' sfc concrete and PCR 1506/R/B/W/T. 10/28 - ASPH/CONC. PCR: 862/F/A/W/T, HIRL. ALS 10. Rwy 10 Right-Hand Circuit. Rwy 10 first 322' sfc concrete and PCR 1175/R/A/W/T. Rwy 28 first 499' sfc concrete and PCR 1175/R/A/W/T. 11L/29R - HIRL. ALS. Rwy 11L Right-Hand Circuit. First 984' sfc concrete with and PCR 1506/R/B/W/T. 11R/29L - HIRL. Rwy 11R Right-Hand Circuit. Rwy 11R/29L first 1437'/866' sfc concrete PCR 1175/R/A/W/T and H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 10 H24.",
       28.5669444444444,
       77.1019444444444,
-      "PCN 93/F/C/W/T, "
+      "PCN 93/F/C/W/T"
     ]
   ],
   "VIJP": [
@@ -29847,10 +29847,10 @@
       11178,
       11178,
       11178,
-      "08/26 - ASPH/CONC. PCR: 708/F/B/W/T, HIRL. First 2133 ft rwy 26 sfc concrete with and PCR 869/R/A/W/T. H24. Customs: By operational requirements 2 hr PNR. Jet A-1. ABN. Fire 8 , fire 9 avbl 1hr PN.",
+      "08/26 - ASPH/CONC. PCR: 708/F/B/W/T. HIRL. First 2133 ft rwy 26 sfc concrete with and PCR 869/R/A/W/T. H24. Customs: By operational requirements 2 hr PNR. Jet A-1. ABN. Fire 8 , fire 9 avbl 1hr PN.",
       26.8177777777778,
       75.8002777777778,
-      "PCN 71/F/B/W/T"
+      "PCN 71/F/B/W/T, "
     ],
     [
       "RW26",
@@ -29865,10 +29865,10 @@
       11178,
       11178,
       11178,
-      "08/26 - ASPH/CONC. PCR: 708/F/B/W/T, HIRL. First 2133 ft rwy 26 sfc concrete with and PCR 869/R/A/W/T. H24. Customs: By operational requirements 2 hr PNR. Jet A-1. ABN. Fire 8 , fire 9 avbl 1hr PN.",
+      "08/26 - ASPH/CONC. PCR: 708/F/B/W/T. HIRL. First 2133 ft rwy 26 sfc concrete with and PCR 869/R/A/W/T. H24. Customs: By operational requirements 2 hr PNR. Jet A-1. ABN. Fire 8 , fire 9 avbl 1hr PN.",
       26.8177777777778,
       75.8002777777778,
-      "PCN 71/F/B/W/T"
+      "PCN 71/F/B/W/T, "
     ]
   ],
   "VILK": [
@@ -36191,7 +36191,7 @@
       11522,
       10735,
       10538,
-      "10/28 - ASPHALT. - NONE. - NONE. - NONE.",
+      "10/28 - HIRL. HIALS. Rwy 28 Right-Hand Circuit. H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 6.",
       24.135,
       38.0522222222222,
       "PCN 57/F/A/W/T"
@@ -36209,7 +36209,7 @@
       11522,
       10735,
       10538,
-      "10/28 - ASPHALT. - NONE. - NONE. - NONE.",
+      "10/28 - HIRL. HIALS. Rwy 28 Right-Hand Circuit. H24. ATND SKD H24. Customs: H24. Jet A-1. ABN. Fire 6.",
       24.135,
       38.0522222222222,
       "PCN 57/F/A/W/T"
@@ -36294,10 +36294,10 @@
   "OSAP": [
     [
       "RW09L",
-      91,
+      94,
       1276,
       9547,
-      6,
+      3,
       "Aleppo (Aleppo Intl)",
       "ALP",
       1276,
@@ -36312,10 +36312,10 @@
     ],
     [
       "RW27R",
-      271,
+      274,
       1255,
       9547,
-      6,
+      3,
       "Aleppo (Aleppo Intl)",
       "ALP",
       1276,
@@ -36330,10 +36330,10 @@
     ],
     [
       "RW09R",
-      91,
+      94,
       1274,
       9547,
-      6,
+      3,
       "Aleppo (Aleppo Intl)",
       "ALP",
       1276,
@@ -36348,10 +36348,10 @@
     ],
     [
       "RW27L",
-      271,
+      274,
       1255,
       9547,
-      6,
+      3,
       "Aleppo (Aleppo Intl)",
       "ALP",
       1276,
@@ -36368,10 +36368,10 @@
   "OSDI": [
     [
       "RW05L",
-      43,
+      45,
       1996,
       11811,
-      5,
+      3,
       "Damascus (Damascus Intl)",
       "DAM",
       2020,
@@ -36386,10 +36386,10 @@
     ],
     [
       "RW23R",
-      223,
+      225,
       1987,
       11811,
-      5,
+      3,
       "Damascus (Damascus Intl)",
       "DAM",
       2020,
@@ -36407,7 +36407,7 @@
       43,
       2014,
       11811,
-      5,
+      3,
       "Damascus (Damascus Intl)",
       "DAM",
       2020,
@@ -36425,7 +36425,7 @@
       223,
       1994,
       11811,
-      5,
+      3,
       "Damascus (Damascus Intl)",
       "DAM",
       2020,
